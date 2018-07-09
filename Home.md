@@ -1,4 +1,4 @@
-__Suggest any updates by [Submitting a New Issue](https://github.com/classyllama/llamaisms/issues/new/choose).__
+__Suggest any updates by [Submitting a New Issue](https://github.com/classyllama/llamaisms/issues/new/choose) or emailing [kevin.kirchner@classyllama.com](mailto:kevin.kirchner@classyllama.com).__
 
 
 _NOTE: When a term is linked, then it has a definition. No link means no definition yet._
