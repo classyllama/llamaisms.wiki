@@ -1,5 +1,7 @@
 NOTE: When a term is linked, then it has a definition. No link means no definition yet.
 
+Suggest any updates by [Submitting a New Issue](https://github.com/classyllama/llamaisms/issues/new/choose).
+
 ### Roles & Teams
 - PM / Project Manager
 - SA / Solutions Architect
