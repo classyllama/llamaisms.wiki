@@ -1,6 +1,7 @@
-NOTE: When a term is linked, then it has a definition. No link means no definition yet.
+__Suggest any updates by [Submitting a New Issue](https://github.com/classyllama/llamaisms/issues/new/choose).__
 
-Suggest any updates by [Submitting a New Issue](https://github.com/classyllama/llamaisms/issues/new/choose).
+
+_NOTE: When a term is linked, then it has a definition. No link means no definition yet._
 
 ### Roles & Teams
 - PM / Project Manager
